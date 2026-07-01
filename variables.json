@@ -1,0 +1,8 @@
+{
+    "pk":               "id_categoria",
+    "singular":         "category",
+    "plural":           "categories",
+    "etiquetaSingular": "categoría",
+    "etiquetaPlural":   "categorias",
+    "endpoint":         "categorias"
+}
